@@ -1,0 +1,40 @@
+.marker-container {
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+}
+
+.pulse {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  position: absolute;
+  animation: pulse 1.5s infinite;
+  opacity: 0.6;
+}
+
+/* COLORS */
+.green { background: #22c55e; }
+.yellow { background: #eab308; }
+.red { background: #ef4444; }
+
+/* SELECTED TEAM */
+.selected .dot {
+  box-shadow: 0 0 10px white, 0 0 20px white;
+}
+
+/* ANIMATION */
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.8); opacity: 0.2; }
+  100% { transform: scale(1); opacity: 0.6; }
+}
